@@ -2,16 +2,28 @@
 
 Definition of endpoint: a URL at which a functionality is mounted that returns HTTP data
 
-The project defines endpoint URLs as relative to a WSGI program hosted on a web server. A WSGI program uses source code to convert business logic to a particular functionality/
+See [HTTP message body on Wikipedia](https://en.wikipedia.org/wiki/HTTP_message_body) for more information about HTTP data.
+
+The project defines endpoint URLs as relative to a WSGI program hosted on a web server. A WSGI program uses source code to convert business logic to a particular functionality
+
+See [Web Server Gateway Interface on Wikipedia](https://en.wikipedia.org/wiki/Web_Server_Gateway_Interface) for more information about what WSGI is.
+
+See [Business Logic on Wikipedia](https://en.wikipedia.org/wiki/Business_logic) for more information about business logic.
 
 The project defines business logic as activities that need to occur utilizing a particular item in order to fulfill institutional requirements.
 
 The project defines an item as a single file that may have 1 or more versions that may be present on-disk or generated dynamically on-demand by client.
 
+See [Computer file on Wikipedia](https://en.wikipedia.org/wiki/Computer_file) for more information about what a computer file is.
+
 The project defines client as either
 
 - an individual sitting in front of a computer clicking on a link in a program (either email, web browser, et cetera) with the express intent of being able to view a particular item.
 - a program running on a server requesting an item. This program may be acting on behalf of a human individual or as part of another program.
+
+See [Wikipedia about client computer](https://en.wikipedia.org/wiki/Client_(computing)) for more information about client computing.
+
+Also see [Wikepedia about client user](https://en.wikipedia.org/wiki/User_(computing)) for more information about what is a computer user.
 
 # Endpoint construction
 
