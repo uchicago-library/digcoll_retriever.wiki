@@ -60,8 +60,8 @@ The project defines descriptive metadata as a description of the intellectual un
 
 In endpoints 5-7 the context is ocr. The sub-context is either /limb or /pos or /jej.
 
-8. /[identifer]/jpg/tech_metadata = a context and sub-context that returns technical metadata about the jpg representation of item [identifier]
-9. /[identifier]/tif/tech_metadata = a context and sub-context that returns technical metadata about the tif representation of item [identifier]
+8. /[identifer]/jpg/technical_metadata = a context and sub-context that returns technical metadata about the jpg representation of item [identifier]
+9. /[identifier]/tif/technical_metadata = a context and sub-context that returns technical metadata about the tif representation of item [identifier]
 
 In endpoints 8 and 9 the context is either jpg or tif. The sub-context is /tech_metadata. 
 
@@ -83,8 +83,8 @@ This may be generated dynamically from tif representation of intellectual unit.
 
 2. /[identifier/tif returns byte stream of tif representation of intellectual unit as http response
 3. /[identifier]/pdf returns byte stream of Adobe PDF representation of intellectual unit as http response
-4. /[identifier]/tif/tech_metadata
-5. /identifier]/jpg/tech_metadata
+4. /[identifier]/tif/technical_metadata
+5. /identifier]/jpg/technical_metadata
 
 endpoints 4 and 5 return JSON data adhering to the following schema. 
 
