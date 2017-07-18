@@ -43,12 +43,13 @@ This document will display endpoints like this example: /[identifier]/ocr/jej
 1. /[identifier]/stat = the only context guaranteed to exist on every valid identifier. Its functionality is to produce a listing of other supported contexts.
 2. /[identifier]/jpg?width=[number_1]&height=[number_2] = a context that returns a jpg representation of the item [identifier]
 
-In this case a request is being made for a jpg that a width defined as [number_1] and a height defined by [number_2]. If you do not use these parameters, sensible defaults will be used in the functionality.
+In this case a request is being made for a jpg that a width defined as [number_1] and a height defined by [number_2]. If you do not use these parameters, sensible defaults will be used in the functionality. Comment (CB): If only
+one parameter is provided (e.g., width), the other should be generated proportionately with respect to the original image being resized; i.e., a 2x3 image should remain 2x3, e.g., 1x1.5.
 
 See https://en.wikipedia.org/wiki/Query_string for a description of URL parameters.
 
 3. /[identifier]/tif = a context that returns a tif representation of the item [identifier]
-4. /[identifier]/metadata = a context that returns descriptive metadata. Descriptive metadata is most often human created or curated.
+4. /[identifier]/metadata = a context that returns descriptive metadata. Descriptive metadata is most often human created or curated. Comment (CB): So "metadata" defaults to what amounts to descriptive_metadata? Are we comfortable with that?
 
 In endpoints 1-4 the contexts are either /stat, /jpg, /tif, or /metadata.
 
@@ -107,7 +108,7 @@ endpoints 4 and 5 return JSON data adhering to the following schema.
 
 7. /[identifier/]/ocr/pos returns byte stream representation of POS OCR data of a tif representation for a particular intellectual unit
 
- TODO find definiton of POS OCR data and insert it here
+ TODO find definition of POS OCR data and insert it here
 
 8. /[identifier]/ocr/jej 
 
