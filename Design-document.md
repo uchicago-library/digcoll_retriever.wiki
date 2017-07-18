@@ -103,15 +103,15 @@ endpoints 4 and 5 return JSON data adhering to the following schema.
 
 6. /[identifier]/ocr/limb returns byte stream representation of LIMB OCR data of a tif representation for a particular intellectual unit
 
-# TODO find url defining LIMB Specification and insert it here
+ TODO find url defining LIMB Specification and insert it here
 
 7. /[identifier/]/ocr/pos returns byte stream representation of POS OCR data of a tif representation for a particular intellectual unit
 
-# TODO find definiton of POS OCR data and insert it here
+ TODO find definiton of POS OCR data and insert it here
 
 8. /[identifier]/ocr/jej 
 
-# TODO ask John Jung what this format is. link specification document.
+ TODO ask John Jung what this format is. link specification document.
 
 9. /[identifier]/jpg returns a byte stream representation of the intellectual unit as a jpg
 
