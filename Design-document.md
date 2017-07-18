@@ -49,7 +49,7 @@ one parameter is provided (e.g., width), the other should be generated proportio
 See https://en.wikipedia.org/wiki/Query_string for a description of URL parameters.
 
 3. /[identifier]/tif = a context that returns a tif representation of the item [identifier]
-4. /[identifier]/metadata = a context that returns descriptive metadata. Descriptive metadata is most often human created or curated. Comment (CB): So "metadata" defaults to what amounts to descriptive_metadata? Are we comfortable with that?
+4. /[identifier]/metadata = a context that returns descriptive metadata. Descriptive metadata is most often human created or curated.
 
 In endpoints 1-4 the contexts are either /stat, /jpg, /tif, or /metadata.
 
