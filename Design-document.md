@@ -40,7 +40,7 @@ This document will display endpoints like this example: /[identifier]/ocr/jej
 [identifier] = should be read as insert the identifier here (do not include square brackets).
 /ocr/jej = the rest of the endpoint consisting of context and subcontext
 
-1. /[identifier]/stat = the only context guaranteed to exist on every valid identifier. Its functionality is to produce a listing of other supported contexts.
+1. /[identifier]/stat = the only context guaranteed to exist on every valid identifier. Its functionality is to produce a listing of other supported contexts. (basic)
 2. /[identifier]/jpg?width=[number_1]&height=[number_2] = a context that returns a jpg representation of the item [identifier]
 
 In this case a request is being made for a jpg that a width defined as [number_1] and a height defined by [number_2]. If you do not use these parameters, sensible defaults will be used in the functionality. Comment (CB): If only
@@ -48,29 +48,31 @@ one parameter is provided (e.g., width), the other should be generated proportio
 
 See https://en.wikipedia.org/wiki/Query_string for a description of URL parameters.
 
-3. /[identifier]/tif = a context that returns a tif representation of the item [identifier]
-4. /[identifier]/metadata = a context that returns descriptive metadata. Descriptive metadata is most often human created or curated.
+3. /[identifier]/tif = a context that returns a tif representation of the item [identifier] (basic)
+4. /[identifier]/metadata = a context that returns descriptive metadata. Descriptive metadata is most often human created or curated. (basic)
 
 In endpoints 1-4 the contexts are either /stat, /jpg, /tif, or /metadata.
 
 The project defines descriptive metadata as a description of the intellectual unit represented by an item.
 
-5. /[identifier]/ocr/limb = a context and sub-context that returns LIMB representation of the item [identifier]
-6. /[identifier]/ocr/pos = a context and sub-context that returns POS representation of the item [identifier]
-7. /[identifier]/ocr/jej = a context and sub-context that runs the OCR data in the format required for the Campus Publication website and the Internet Archive BookReader program
+5. /[identifier]/ocr/limb = a context and sub-context that returns LIMB representation of the item [identifier] (basic)
+6. /[identifier]/ocr/pos = a context and sub-context that returns POS representation of the item [identifier] (basic)
+7. /[identifier]/ocr/jej = a context and sub-context that runs the OCR data in the format required for the Campus Publication website and the Internet Archive BookReader program (advanced)
 
 In endpoints 5-7 the context is ocr. The sub-context is either /limb or /pos or /jej.
 
-8. /[identifer]/jpg/technical_metadata = a context and sub-context that returns technical metadata about the jpg representation of item [identifier]
-9. /[identifier]/tif/technical_metadata = a context and sub-context that returns technical metadata about the tif representation of item [identifier]
+8. /[identifer]/jpg/technical_metadata = a context and sub-context that returns technical metadata about the jpg representation of item [identifier] (basic)
+9. /[identifier]/tif/technical_metadata = a context and sub-context that returns technical metadata about the tif representation of item [identifier] (basic)
 
 In endpoints 8 and 9 the context is either jpg or tif. The sub-context is /tech_metadata. 
 
 The project defines technical metadata as information pertaining to byte representation of intellectual units in various file formats
 
-10. /[identifier]/pdf = a context that returns an Adobe PDF representation of the item [identifier]
+10. /[identifier]/pdf = a context that returns an Adobe PDF representation of the item [identifier] (basic)
 
 In endpoint 10 the context is pdf.
+
+In the above 10 endpoints, any endpoint marked as basic will be available in the demonstration/prototype. Any endpoint marked advanced would not be included in the prototype but would be developed before it goes into production.
 
 DISCLAIMER: the following information is meant for developers utilizing this API. If this does not describe you use of the system, please skip down to the phrase "END OF TECHNICAL DOCUMENTATION
 
